@@ -1,0 +1,4 @@
+e2ebed1fea09eb0945aee6aefe41326360cc615042d5669b89fbb4bbdb8ed2fe  Artifacts-FM1-beta-v25.zip
+3c0239cb2d12eac87228a87a38ab7e1b0d0c37d7bf69fdaa954b968c7d581578  Artifacts-cheat-sheet.md
+0a2acd0249814e2a7e20d27f1dc18198d2235e8df38d0953aa2daaa31dd6fd9f  Artifacts-cheat-sheet.pdf
+8b3966934eb08c669c543a938714b9d5d347bd891519f6a6fd15ad76c7c623eb  Artifacts-guide.md
