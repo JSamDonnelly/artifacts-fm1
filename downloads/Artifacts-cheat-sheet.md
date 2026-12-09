@@ -51,4 +51,8 @@ Left to right: **sus2 / sus4 / 6 / minor 7 / major 7 / 9 / 11 (#11 over a major 
 
 Hold to change the chord. Release to restore it. In Free Chords and In-key Chords those upper keys choose roots instead; in Chromatic Notes and Learn they play individual notes.
 
-Private beta v25. 12 synth voices. Play mode starts at Progressions; voice and spaced-key preferences are remembered. The rename from Still starts those two preferences off once. Native note-scale quantization and full parameter save/recall are not included.
+## Battery ribbon
+
+Persistent at the bottom of each Artifacts page: sage full/half = healthy; amber quarter = lower; short coral = low; outline + dash = unavailable. Coarse voltage indication, not a percentage or charging indicator. Install the complete firmware for battery support.
+
+Beta v27. 12 synth voices. Play mode starts at Progressions; voice and spaced-key preferences are remembered. The rename from Still starts those two preferences off once. Native note-scale quantization and full parameter save/recall are not included.

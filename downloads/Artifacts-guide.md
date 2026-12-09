@@ -1,6 +1,6 @@
-# Artifacts — private FM-1 beta v25
+# Artifacts — FM-1 beta v27
 
-About 6 dB more output than v24, with the existing peak limiter retained. Nine sounds, 45 built-in progressions, Free Chords, a chromatic keyboard, and a reverb cloud. This is a private development build for an M-VAVE FM-1, not an SMK-37. Please send feedback to Sam with the build number **v25**.
+New in v27: a persistent battery ribbon, gentler independent reverb movement, smoother bloom, and feedback filtering that keeps long chords clearer. The louder v25 output and peak limiter are retained. Nine sounds, 45 built-in progressions, Free Chords, a chromatic keyboard, and a reverb cloud. This is a development beta for an M-VAVE FM-1, not an SMK-37. Please send feedback to Sam with the build number **v27**.
 
 ## Start playing
 
@@ -49,6 +49,10 @@ Upper keys, left to right: sus2, sus4, 6, minor seventh, major seventh, 9, 11 (s
 
 ARP opens Learn. Its keys play individual chromatic notes, while target LEDs show the chord to build. K1 chooses root, K2 type, K3 inversion, and **K4 moves to the next/previous progression chord**. PLAY also advances. The large heading stays on the target chord. Learn follows the selected progression, not the most recently played Free Chord.
 
+## Battery ribbon
+
+The bottom of every Artifacts page shows the battery: full or half-length sage is healthy, quarter-length amber is lower, and a short coral ribbon is low. An outline and dash mean the reading is unavailable. This is a coarse voltage indication, not an exact charge percentage or a charging indicator. The medium state fills exactly half the track. Battery calibration on hardware is still being tested. Use the complete firmware installer; the module alone on an older host cannot read battery voltage.
+
 ## Sound and reverb
 
 PRESETS cycles Distorted Rhodes, Glass Bells, Warm Analog Pad, Felt Piano, Soft Pluck, Swell, String Machine, Choir Ooh and Clean FM Piano. These are synthesized sounds, not sampled acoustic instruments.
@@ -92,7 +96,7 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe install.py
 ```
 
-Power off/on after installation. The USB identity is **FM-1_921**; the module version is **v25**. `artifacts-v25.dock` is an alternative module for existing fm1-dock users; most testers should use the HTML standalone installer instead.
+Power off/on after installation. The USB identity is **FM-1_921**; the module version is **v27**. `artifacts-v27.dock` is included for advanced users. Use the HTML standalone installer to get the matching host and working battery service; an older host shows an unknown battery reading.
 
 ## If something goes wrong
 
@@ -107,13 +111,14 @@ Power off/on after installation. The USB identity is **FM-1_921**; the module ve
 2. In Free Chords, try major → minor → seventh types on different roots. Hold/release SAVE for sus4. Try inversions and Smooth/Fixed voicing.
 3. In In-key Chords, try all keys in C major, A minor and other modes. Turn ENV K4 through Triads, Sevenths, Ninths and Lush while holding a chord. Press OCT-/+ on high and low keys; the whole chord should move together. Try adjacent roots with overlapping presses; each strike should sound clearly. Check the displayed chord against what you hear. Then in Chromatic Notes, play both rows, hold several notes, change sound and octave, and release every key. Check for stuck notes or missing keys.
 4. Switch modes while holding keys. Open Learn, complete a chord and advance with K4. Return to playing.
-5. Play hard with different sounds and reverb sizes. Report crackles, clipping, unexpected pitch changes or display glitches. Include the instrument, chord, reverb, monitor setup and whether a power cycle fixes it.
+5. Check the battery ribbon across cloud, Learn and progression screens. Report an implausible or missing reading, especially after changing power source.
+6. Play hard with different sounds and reverb sizes. Report crackles, clipping, unexpected pitch changes or display glitches. Include the instrument, chord, reverb, monitor setup and whether a power cycle fixes it.
 
 Please send Sam the build number, exact steps, what you expected, what happened, and a short recording if useful. Include Mac/Windows version, previous firmware and any installer error for installation problems. No telemetry or automatic feedback upload is included.
 
 ## Scope and credits
 
-Private development beta, not a public release. Scale-quantized single-note playing, full parameter save/recall, full spoken learning, and sustained hardware endurance testing are unfinished. The reverb is our own implementation; it is not Valhalla code or a promise of Supermassive equivalence.
+Public development beta. v27 passes native and compiled-emulator checks; physical installation, cold-start/listening confirmation, battery calibration and Windows hardware testing remain pending. Scale-quantized single-note playing, full parameter save/recall, full spoken learning, and sustained hardware endurance testing are unfinished. The reverb is our own implementation; it is not Valhalla code or a promise of Supermassive equivalence.
 
 The one-page printable cheat sheet and plain-text reference, matching complete source, GPL-3.0 licence, framework credits, font licence and speech provenance are included. Framework: https://github.com/joakimeriksson/fm1-dock. The font is derived from Terminus under SIL OFL 1.1. No Orchid code or assets are included.
 
