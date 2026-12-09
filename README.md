@@ -1,11 +1,13 @@
 # Artifacts for FM-1
 
-Public beta download and installation page. Firmware v27, installer revision 2.
+Public beta download and installation page. Firmware v1.5, installer revision 3.
 
 https://soundsbysam.net/artifacts redirects to this GitHub Pages site.
 
-Both index.html (inline installer) and install.html embed the same v27 firmware as downloads/Artifacts-FM1-beta-v27.zip. The main button downloads the ZIP directly. Browser installation stays on the homepage. The ZIP includes the complete host/module, offline installer, matching source, licences, printable cheat sheet and guide.
+Both index.html (inline installer) and install.html embed the exact v1.5 firmware in downloads/Artifacts-FM1-v1.5.zip. The main button downloads the ZIP directly. Browser installation stays on the homepage. The ZIP includes the complete host/module, offline installer, matching source, licences, printable cheat sheet and guide.
 
-v27 includes the persistent battery ribbon and richer reverb. Battery calibration, physical v27 installation/cold-start/listening checks, and Windows hardware testing remain pending. Both chip variants are supported in code; newer-chip hardware testing remains pending. See the release notes and VALIDATION.md inside the ZIP.
+v1.5 includes the persistent battery ribbon, smoother reverb modulation and the approved high-cut wet return. The audio preview was rendered with that sound engine. Public version 1.5 maps to internal framework build 29; firmware bytes match the approved development candidate.
 
-The old v25 ZIP remains available at its original URL for existing links; the main page serves v27.
+Battery calibration, physical v1.5 installation/cold-start/listening checks, and Windows hardware testing remain pending. Both chip variants are supported in code; newer-chip hardware testing remains pending. See the release notes and VALIDATION.md inside the ZIP.
+
+Old v25 and v27 ZIPs remain available at their original URLs for existing links; the main page serves v1.5.

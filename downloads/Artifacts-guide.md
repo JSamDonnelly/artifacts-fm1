@@ -1,6 +1,6 @@
-# Artifacts — FM-1 beta v27
+# Artifacts — FM-1 beta v1.5
 
-New in v27: a persistent battery ribbon, gentler independent reverb movement, smoother bloom, and feedback filtering that keeps long chords clearer. The louder v25 output and peak limiter are retained. Nine sounds, 45 built-in progressions, Free Chords, a chromatic keyboard, and a reverb cloud. This is a development beta for an M-VAVE FM-1, not an SMK-37. Please send feedback to Sam with the build number **v27**.
+New in v1.5: the approved warm reverb with a stronger high cut, smoother modulation, and a persistent battery ribbon. The high cut filters the reverb, delay repeats and held tail; the dry instrument stays clear. The louder v25 output and peak limiter are retained. Nine sounds, 45 built-in progressions, Free Chords, a chromatic keyboard, and a reverb cloud. This is a development beta for an M-VAVE FM-1, not an SMK-37. Please send feedback to Sam with the build number **v1.5**.
 
 ## Start playing
 
@@ -96,7 +96,7 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe install.py
 ```
 
-Power off/on after installation. The USB identity is **FM-1_921**; the module version is **v27**. `artifacts-v27.dock` is included for advanced users. Use the HTML standalone installer to get the matching host and working battery service; an older host shows an unknown battery reading.
+Power off/on after installation. The public release is **v1.5**. The framework’s diagnostic screen may show internal build **29**; the installer checks that exact build. The USB identity remains **FM-1_921**. `artifacts-v1.5.dock` is included for advanced users. Use the HTML standalone installer to get the matching host and working battery service; an older host shows an unknown battery reading.
 
 ## If something goes wrong
 
@@ -118,7 +118,7 @@ Please send Sam the build number, exact steps, what you expected, what happened,
 
 ## Scope and credits
 
-Public development beta. v27 passes native and compiled-emulator checks; physical installation, cold-start/listening confirmation, battery calibration and Windows hardware testing remain pending. Scale-quantized single-note playing, full parameter save/recall, full spoken learning, and sustained hardware endurance testing are unfinished. The reverb is our own implementation; it is not Valhalla code or a promise of Supermassive equivalence.
+Public development beta. v1.5 passes native and compiled-emulator checks; physical installation, cold-start/listening confirmation, battery calibration and Windows hardware testing remain pending. Scale-quantized single-note playing, full parameter save/recall, full spoken learning, and sustained hardware endurance testing are unfinished. The reverb is our own implementation; it is not Valhalla code or a promise of Supermassive equivalence.
 
 The one-page printable cheat sheet and plain-text reference, matching complete source, GPL-3.0 licence, framework credits, font licence and speech provenance are included. Framework: https://github.com/joakimeriksson/fm1-dock. The font is derived from Terminus under SIL OFL 1.1. No Orchid code or assets are included.
 
