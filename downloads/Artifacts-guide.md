@@ -1,6 +1,6 @@
-# Artifacts — FM-1 beta v1.5.1
+# Artifacts — FM-1 beta v1.5.2
 
-New in v1.5.1: Joyous 3 is the startup progression, with ordinary triads. This retains the approved warm reverb with a stronger high cut, smoother modulation, and a persistent battery ribbon. The high cut filters the reverb, delay repeats and held tail; the dry instrument stays clear. The louder v25 output and peak limiter are retained. Nine sounds, 45 built-in progressions, Free Chords, a chromatic keyboard, and a reverb cloud. This is a development beta for an M-VAVE FM-1, not an SMK-37. Please send feedback to Sam with the build number **v1.5.1**.
+New in v1.5.2: a branded on-device firmware update screen shows real transfer progress, verification and restart. Keep power and USB connected until the installer confirms completion. Joyous 3 remains the startup progression, with ordinary triads. This retains the approved warm reverb with a stronger high cut, smoother modulation, and a persistent battery ribbon. The high cut filters the reverb, delay repeats and held tail; the dry instrument stays clear. The louder v25 output and peak limiter are retained. Nine sounds, 45 built-in progressions, Free Chords, a chromatic keyboard, and a reverb cloud. This is a development beta for an M-VAVE FM-1, not an SMK-37. Please send feedback to Sam with the build number **v1.5.2**.
 
 ## Start playing
 
@@ -70,6 +70,8 @@ GLO toggles basic voice guidance. It announces mode names, control functions, so
 3. Connect the powered-on FM-1 with a USB data cable. Connect only the device you intend to update; close DAWs and other MIDI browser tabs.
 4. Click **Connect FM-1** and allow MIDI control when the browser asks.
 5. Click **Install Artifacts**, review the connected device, and confirm **Install now**. This replaces your current firmware. Keep power and USB connected throughout writing.
+The device shows an Artifacts title, warm cloud and percentage during the new loader’s transfer. The early preparing screen belongs to your currently installed firmware, so its design may differ on this first update. A resumed older loader keeps its original screen. 99% means the final checks are running; 100% means the write verified and the device is restarting. An interrupted update says “Update paused”; reconnect in the installer.
+
 6. When the page says the firmware is written, fully power the FM-1 off and back on. Leave USB connected and click **Check startup**. The page checks the actual Artifacts version and both cores before saying it is ready.
 
 No Python, Terminal, account, web upload or additional download is needed for this route. The single HTML file contains the firmware and updater; it checks SHA-256, package CRCs, model and loader. Browser MIDI support requires desktop Chrome/Edge; Safari is not supported. The update loader and overlap checks are the pinned framework's. Existing add-ons in the new firmware's space cause refusal; send Sam the message instead of forcing it. Keep your current firmware's installer if you want to return to it.
@@ -96,7 +98,7 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe install.py
 ```
 
-Power off/on after installation. The public release is **v1.5.1**. The framework’s diagnostic screen may show internal build **30**; the installer checks that exact build. The USB identity remains **FM-1_921**. `artifacts-v1.5.1.dock` is included for advanced users. Use the HTML standalone installer to get the matching host and working battery service; an older host shows an unknown battery reading.
+Power off/on after installation. The public release is **v1.5.2**. The framework’s diagnostic screen may show internal build **32**; the installer checks that exact build. The USB identity remains **FM-1_921**. `artifacts-v1.5.2.dock` is included for advanced users. Use the HTML standalone installer to get the matching host and working battery service; an older host shows an unknown battery reading.
 
 ## If something goes wrong
 
@@ -118,7 +120,7 @@ Please send Sam the build number, exact steps, what you expected, what happened,
 
 ## Scope and credits
 
-Public development beta. v1.5.1 passes native and compiled-emulator checks; physical installation, cold-start/listening confirmation, battery calibration and Windows hardware testing remain pending. Scale-quantized single-note playing, full parameter save/recall, full spoken learning, and sustained hardware endurance testing are unfinished. The reverb is our own implementation; it is not Valhalla code or a promise of Supermassive equivalence.
+Public development beta. v1.5.2 passes native and compiled-emulator checks; USB installation and automatic restart were verified on Sam’s FM-1, and Sam confirmed the detailed update cloud and percentage. Battery calibration, sustained listening/endurance, Windows and newer-chip hardware testing remain pending. Scale-quantized single-note playing, full parameter save/recall, full spoken learning, and sustained hardware endurance testing are unfinished. The reverb is our own implementation; it is not Valhalla code or a promise of Supermassive equivalence.
 
 The one-page printable cheat sheet and plain-text reference, matching complete source, GPL-3.0 licence, framework credits, font licence and speech provenance are included. Framework: https://github.com/joakimeriksson/fm1-dock. The font is derived from Terminus under SIL OFL 1.1. No Orchid code or assets are included.
 

@@ -55,4 +55,4 @@ Hold to change the chord. Release to restore it. In Free Chords and In-key Chord
 
 Persistent at the bottom of each Artifacts page: sage full/half = healthy; amber quarter = lower; short coral = low; outline + dash = unavailable. Coarse voltage indication, not a percentage or charging indicator. Install the complete firmware for battery support.
 
-Beta v1.5.1. 12 synth voices. Play mode starts at Progressions; voice and spaced-key preferences are remembered. The rename from Still starts those two preferences off once. Native note-scale quantization and full parameter save/recall are not included.
+Beta v1.5.2. 12 synth voices. Play mode starts at Progressions; voice and spaced-key preferences are remembered. The rename from Still starts those two preferences off once. Native note-scale quantization and full parameter save/recall are not included.
