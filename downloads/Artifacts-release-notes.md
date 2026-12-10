@@ -1,4 +1,11 @@
-# Artifacts v1.5.2
+# Artifacts v1.5.3
+
+- Turn ALGORITHM to show the reverb size in large green type. Mix, Time, Tail and Blur remain readable below it.
+- Turn PRESETS to see the sound name in large type on the Tone page. Longer names wrap onto two lines.
+
+The public version is v1.5.3. The firmware diagnostics may show internal build 33.
+
+## Artifacts v1.5.2
 
 Released 2026-12-10.
 
