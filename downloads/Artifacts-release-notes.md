@@ -1,4 +1,12 @@
-# Artifacts v1.5.3
+# Artifacts v1.6.0
+
+- Open **SEQ** and turn **SELECT** to **Long Form** for six eight-chord progressions. The white keys play all eight steps in order. Press **LFO** to space them across the keyboard.
+- Learn follows all eight steps. **PLAY** advances to the next chord and wraps at the end.
+- The Artifacts synth mix gets up to 5 dB of extra output gain. The peak limiter catches loud attacks, including when its gain recovers after a peak.
+
+The FM-1 diagnostics identify this release as build 34.
+
+## Artifacts v1.5.3
 
 - Turn ALGORITHM to show the reverb size in large green type. Mix, Time, Tail and Blur remain readable below it.
 - Turn PRESETS to see the sound name in large type on the Tone page. Longer names wrap onto two lines.
