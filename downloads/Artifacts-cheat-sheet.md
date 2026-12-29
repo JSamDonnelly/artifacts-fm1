@@ -11,9 +11,9 @@
 
 ## LFO = Spaced Chords
 
-In **Progressions**, press **LFO** to leave a silent, unlit key between each chord. Hit the lit keys. Press LFO again for close spacing. The setting is remembered.
+In **Progressions**, spacing starts on. Play the lit white keys. Every other white key is a silent gap. Press **LFO** for adjacent chords. The setting is remembered.
 
-Example: **C - gap - Am - gap - F - gap - G - gap**.
+Example: **Cmaj - gap - G7 - gap - Amin9 - gap - Emin7 - gap**.
 
 Spacing never disables keys in Free Chords, In-key Chords, Chromatic Notes or Learn.
 
@@ -25,7 +25,7 @@ Spacing never disables keys in Free Chords, In-key Chords, Chromatic Notes or Le
 | ALGORITHM | Choose a reverb preset; opens reverb controls. |
 | HOME | Cloud + reverb: K1 Mix, K2 Time, K3 Tail, K4 Blur. |
 | ENV | Open/close the play-mode selector. |
-| SEQ | Switch to Progressions. SELECT category; K1 key; K2 progression; K3 Smooth/Fixed; K4 Triads/Big Chords. |
+| SEQ | Switch to Progressions. SELECT category; K1 key; K2 progression; K3 Smooth/Fixed; K4 left for Triads, right for Big Chords. |
 | EDIT | Cycle control pages. Tone: K1 Drive, K2 Tone. |
 | FX | Freeze/release the existing reverb tail. |
 | SEL | Open/close the input to the reverb. |
@@ -55,4 +55,4 @@ Hold to change the chord. Release to restore it. In Free Chords and In-key Chord
 
 Persistent at the bottom of each Artifacts page: sage full/half = healthy; amber quarter = lower; short coral = low; outline + dash = unavailable. Coarse voltage indication, not a percentage or charging indicator. Install the complete firmware for battery support.
 
-Beta v1.6.1. Use SEQ → SELECT → Long Form to find eight-chord phrases. 12 synth voices. Startup uses Warm Analog Pad and Pop Journey in Long Form. Play mode starts at Progressions. Voice and spaced-key preferences are remembered. The rename from Still starts those two preferences off once. Native note-scale quantization and full parameter save/recall are not included.
+Beta v1.6.2. Use SEQ → SELECT → Long Form to find eight-chord phrases. 12 synth voices. Startup uses Warm Analog Pad and Pop Journey in Long Form. Play mode starts at Progressions. Voice and spaced-key preferences are remembered. Existing saved preferences take priority. Native note-scale quantization and full parameter save/recall are not included.

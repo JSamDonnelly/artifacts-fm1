@@ -1,4 +1,13 @@
-# Artifacts v1.6.1
+# Artifacts v1.6.2
+
+- Warm Analog Pad and Pop Journey now start with Big Chords. The first chord stays Cmaj. The second becomes G7 and the third becomes Amin9.
+- The cloud shows **SEQ > K4** beside the chord size. Press **SEQ**, then turn **K4** left for Triads or right for Big Chords. **K3** still controls Smooth or Fixed voicing. Classics open with triads.
+- Spaced Chords starts on. Every other white key is a silent gap. LFO toggles spacing and a saved choice takes priority after updating.
+- The battery icon doubles in width and height. The brighter ribbon shows medium at half length.
+
+The FM-1 diagnostics identify this release as build 36.
+
+## Artifacts v1.6.1
 
 Artifacts starts with **Warm Analog Pad** and **Pop Journey**, the first eight-chord progression in Long Form. Turn PRESETS to change sound or press SEQ to browse progressions. The key stays in C and Big Chords starts off.
 
