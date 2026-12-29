@@ -9,6 +9,8 @@
 | In-key chords | All keys create a chord from your scale. Other roots snap down to the nearest scale note. | K2 key; K3 scale/mode; K4 Triads / Sevenths / Ninths / Lush. |
 | Chromatic notes | Every key plays one note. Play melodies or build your own chords. | OCT-/+ changes register; PRESETS changes sound. |
 
+**SEQ → K3** turns left for Smooth or right for Fixed. With Big Chords on, Smooth uses inversions to keep shared notes ringing when keys overlap. G7/B means B is the bass note.
+
 ## LFO = Spaced Chords
 
 In **Progressions**, spacing starts on. Play the lit white keys. Every other white key is a silent gap. Press **LFO** for adjacent chords. The setting is remembered.
@@ -55,4 +57,4 @@ Hold to change the chord. Release to restore it. In Free Chords and In-key Chord
 
 Persistent at the bottom of each Artifacts page: sage full/half = healthy; amber quarter = lower; short coral = low; outline + dash = unavailable. Coarse voltage indication, not a percentage or charging indicator. Install the complete firmware for battery support.
 
-Beta v1.6.2. Use SEQ → SELECT → Long Form to find eight-chord phrases. 12 synth voices. Startup uses Warm Analog Pad and Pop Journey in Long Form. Play mode starts at Progressions. Voice and spaced-key preferences are remembered. Existing saved preferences take priority. Native note-scale quantization and full parameter save/recall are not included.
+Beta v1.7.0. Use SEQ → SELECT → Long Form to find eight-chord phrases. 12 synth voices. Startup uses Warm Analog Pad and Pop Journey in Long Form. Play mode starts at Progressions. Voice and spaced-key preferences are remembered. Existing saved preferences take priority. Native note-scale quantization and full parameter save/recall are not included.

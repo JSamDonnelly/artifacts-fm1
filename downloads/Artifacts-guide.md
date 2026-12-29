@@ -1,12 +1,12 @@
-# Artifacts — FM-1 beta v1.6.2
+# Artifacts — FM-1 beta v1.7.0
 
-Turn ALGORITHM to see the reverb size in large type while Mix, Time, Tail and Blur stay visible. Turn PRESETS for a large sound name on the Tone page. Keep power and USB connected until the installer confirms completion. Start with Warm Analog Pad and Pop Journey in Long Form, with Big Chords. This retains the approved warm reverb with a stronger high cut, smoother modulation, and a persistent battery ribbon. The high cut filters the reverb, delay repeats and held tail; the dry instrument stays clear. The instrument mix gains up to 5 dB before the peak limiter. Nine sounds, 51 built-in progressions, Free Chords, a chromatic keyboard, and a reverb cloud. This is a development beta for an M-VAVE FM-1, not an SMK-37. Please send feedback to Sam with the build number **v1.6.2**.
+Turn ALGORITHM to see the reverb size in large type while Mix, Time, Tail and Blur stay visible. Turn PRESETS for a large sound name on the Tone page. Keep power and USB connected until the installer confirms completion. Start with Warm Analog Pad and Pop Journey in Long Form, with Big Chords. This retains the approved warm reverb with a stronger high cut, smoother modulation, and a persistent battery ribbon. The high cut filters the reverb, delay repeats and held tail; the dry instrument stays clear. The instrument mix gains up to 5 dB before the peak limiter. Nine sounds, 51 built-in progressions, Free Chords, a chromatic keyboard, and a reverb cloud. This is a development beta for an M-VAVE FM-1, not an SMK-37. Please send feedback to Sam with the build number **v1.7.0**.
 
 ## Start playing
 
 Spaced Chords starts on. Play the lit white keys and leave the unlit gaps silent. Press **LFO** for adjacent keys. The FM-1 remembers your spacing and voice preferences, including choices saved before updating.
 
-The instrument starts in **Progressions**, with **Warm Analog Pad** and **Long Form → Pop Journey**. With **Big Chords** on, the eight white keys play Cmaj → G7 → Amin9 → Emin7 → Fmaj7 → Cmaj → Dmin7 → G13. Press **SEQ** and turn **K4** left for Triads or right for Big Chords. They repeat across the keyboard with spacing off. PRESETS chooses a sound; ALGORITHM chooses a reverb size. HOME returns to the cloud and the four reverb controls.
+The instrument starts in **Progressions**, with **Warm Analog Pad** and **Long Form → Pop Journey**. Play the first three lit keys in order. You’ll see Cmaj → G7/B → Amin9. Overlap each key with the next to sustain the shared G. Press **SEQ** and turn **K4** left for Triads or right for Big Chords. They repeat across the keyboard with spacing off. PRESETS chooses a sound; ALGORITHM chooses a reverb size. HOME returns to the cloud and the four reverb controls.
 
 **ENV opens Play Mode. Turn K1 or SELECT to choose:**
 
@@ -44,6 +44,8 @@ All 27 keys are lit and playable, including the upper keys. No scale quantizatio
 ## Progressions and learning
 
 SEQ opens 51 progressions. Turn SELECT to **Long Form** for six eight-chord phrases, or browse 30 Classics and three each in Joyous, Gloomy, Playful, Reliable and Dark. An eight-chord phrase plays twice across the white keys, or once with LFO spacing enabled. K1 changes key; K2 chooses progression; K3 chooses Smooth/Fixed voicing; K4 selects Triads/Big Chords. Classics start with triads. Big Chords uses a curated mixture of triads, sevenths and selected wider extensions.
+
+**Smooth Big Chords** chooses a bass note and upper voices from the last chord you played. A slash names the bass note. For example, G7/B means G7 with B in the bass. The arrangement can change if you skip steps or play in reverse. Press PLAY to stop and start fresh. On SEQ, turn K3 left for Smooth or right for Fixed to keep the root in the bass. Holding an inversion key overrides the automatic choice. Open Learn while holding an inverted chord to see its bass position.
 
 Upper keys, left to right: sus2, sus4, 6, minor seventh, major seventh, 9, 11 (sharp 11 over a major third), 13, root position, first inversion, second inversion. Hold these; release to restore the chord. LFO toggles Spaced Chords: alternating white keys become silent, unlit gaps. This setting only applies to Progressions.
 
@@ -98,7 +100,7 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe install.py
 ```
 
-Power off/on after installation. The public release is **v1.6.2**. The framework’s diagnostic screen may show internal build **36**; the installer checks that exact build. The USB identity remains **FM-1_921**. `artifacts-v1.6.2.dock` is included for advanced users. Use the HTML standalone installer to get the matching host and working battery service; an older host shows an unknown battery reading.
+Power off/on after installation. The public release is **v1.7.0**. The framework’s diagnostic screen may show internal build **37**; the installer checks that exact build. The USB identity remains **FM-1_921**. `artifacts-v1.7.0.dock` is included for advanced users. Use the HTML standalone installer to get the matching host and working battery service; an older host shows an unknown battery reading.
 
 ## If something goes wrong
 
@@ -120,7 +122,7 @@ Please send Sam the build number, exact steps, what you expected, what happened,
 
 ## Scope and credits
 
-Public development beta. v1.6.2 passes native and compiled-emulator checks. USB installation, automatic restart and the update screen were verified on Sam’s FM-1 with v1.5.2. Battery calibration, sustained listening/endurance, Windows and newer-chip hardware testing remain pending. Scale-quantized single-note playing, full parameter save/recall, full spoken learning, and sustained hardware endurance testing are unfinished. The reverb is our own implementation; it is not Valhalla code or a promise of Supermassive equivalence.
+Public development beta. v1.7.0 passes native and compiled-emulator checks. USB installation, automatic restart and the update screen were verified on Sam’s FM-1 with v1.5.2. Battery calibration, sustained listening/endurance, Windows and newer-chip hardware testing remain pending. Scale-quantized single-note playing, full parameter save/recall, full spoken learning, and sustained hardware endurance testing are unfinished. The reverb is our own implementation; it is not Valhalla code or a promise of Supermassive equivalence.
 
 The one-page printable cheat sheet and plain-text reference, matching complete source, GPL-3.0 licence, framework credits, font licence and speech provenance are included. Framework: https://github.com/joakimeriksson/fm1-dock. The font is derived from Terminus under SIL OFL 1.1. No Orchid code or assets are included.
 

@@ -1,4 +1,12 @@
-# Artifacts v1.6.2
+# Artifacts v1.7.0
+
+- Smooth Big Chords now chooses inversions from the chord you just played. Overlap keys to sustain the notes that stay in place. Pop Journey opens with Cmaj → G7/B → Amin9 when played in order.
+- Slash labels show the bass note. Open Learn while holding an inversion to see its bass position.
+- Press SEQ and turn K3 right for Fixed root bass, left for Smooth. Upper inversion keys still override the automatic choice. PLAY clears the previous voicing outside Learn.
+
+The FM-1 diagnostics identify this release as build 37.
+
+## Artifacts v1.6.2
 
 - Warm Analog Pad and Pop Journey now start with Big Chords. The first chord stays Cmaj. The second becomes G7 and the third becomes Amin9.
 - The cloud shows **SEQ > K4** beside the chord size. Press **SEQ**, then turn **K4** left for Triads or right for Big Chords. **K3** still controls Smooth or Fixed voicing. Classics open with triads.
