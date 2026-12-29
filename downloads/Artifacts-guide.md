@@ -1,12 +1,12 @@
-# Artifacts — FM-1 beta v1.6.0
+# Artifacts — FM-1 beta v1.6.1
 
-Turn ALGORITHM to see the reverb size in large type while Mix, Time, Tail and Blur stay visible. Turn PRESETS for a large sound name on the Tone page. Keep power and USB connected until the installer confirms completion. Joyous 3 remains the startup progression, with ordinary triads. This retains the approved warm reverb with a stronger high cut, smoother modulation, and a persistent battery ribbon. The high cut filters the reverb, delay repeats and held tail; the dry instrument stays clear. The instrument mix gains up to 5 dB before the peak limiter. Nine sounds, 51 built-in progressions, Free Chords, a chromatic keyboard, and a reverb cloud. This is a development beta for an M-VAVE FM-1, not an SMK-37. Please send feedback to Sam with the build number **v1.6.0**.
+Turn ALGORITHM to see the reverb size in large type while Mix, Time, Tail and Blur stay visible. Turn PRESETS for a large sound name on the Tone page. Keep power and USB connected until the installer confirms completion. Start with Warm Analog Pad and Pop Journey in Long Form, with ordinary triads. This retains the approved warm reverb with a stronger high cut, smoother modulation, and a persistent battery ribbon. The high cut filters the reverb, delay repeats and held tail; the dry instrument stays clear. The instrument mix gains up to 5 dB before the peak limiter. Nine sounds, 51 built-in progressions, Free Chords, a chromatic keyboard, and a reverb cloud. This is a development beta for an M-VAVE FM-1, not an SMK-37. Please send feedback to Sam with the build number **v1.6.1**.
 
 ## Start playing
 
 Renaming from Still gives Artifacts its own saved settings record: GLO voice guidance and LFO spacing start off on the first Artifacts boot. Toggle them once to restore your preferences; subsequent boots remember them.
 
-The instrument starts in **Progressions**, on **Joyous 3 (Fmaj → Cmaj → Gmaj → Cmaj in C)** with ordinary triads. The four chords repeat across the lower/white keys. PRESETS chooses a sound; ALGORITHM chooses a reverb size. HOME returns to the cloud and the four reverb controls.
+The instrument starts in **Progressions**, with **Warm Analog Pad** and **Long Form → Pop Journey**. The eight white-key chords are Cmaj → Gmaj → Amin → Emin → Fmaj → Cmaj → Dmin → Gmaj. They repeat across the keyboard with spacing off. PRESETS chooses a sound; ALGORITHM chooses a reverb size. HOME returns to the cloud and the four reverb controls.
 
 **ENV opens Play Mode. Turn K1 or SELECT to choose:**
 
@@ -98,7 +98,7 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe install.py
 ```
 
-Power off/on after installation. The public release is **v1.6.0**. The framework’s diagnostic screen may show internal build **34**; the installer checks that exact build. The USB identity remains **FM-1_921**. `artifacts-v1.6.0.dock` is included for advanced users. Use the HTML standalone installer to get the matching host and working battery service; an older host shows an unknown battery reading.
+Power off/on after installation. The public release is **v1.6.1**. The framework’s diagnostic screen may show internal build **35**; the installer checks that exact build. The USB identity remains **FM-1_921**. `artifacts-v1.6.1.dock` is included for advanced users. Use the HTML standalone installer to get the matching host and working battery service; an older host shows an unknown battery reading.
 
 ## If something goes wrong
 
@@ -120,7 +120,7 @@ Please send Sam the build number, exact steps, what you expected, what happened,
 
 ## Scope and credits
 
-Public development beta. v1.6.0 passes native and compiled-emulator checks. USB installation, automatic restart and the update screen were verified on Sam’s FM-1 with v1.5.2. Battery calibration, sustained listening/endurance, Windows and newer-chip hardware testing remain pending. Scale-quantized single-note playing, full parameter save/recall, full spoken learning, and sustained hardware endurance testing are unfinished. The reverb is our own implementation; it is not Valhalla code or a promise of Supermassive equivalence.
+Public development beta. v1.6.1 passes native and compiled-emulator checks. USB installation, automatic restart and the update screen were verified on Sam’s FM-1 with v1.5.2. Battery calibration, sustained listening/endurance, Windows and newer-chip hardware testing remain pending. Scale-quantized single-note playing, full parameter save/recall, full spoken learning, and sustained hardware endurance testing are unfinished. The reverb is our own implementation; it is not Valhalla code or a promise of Supermassive equivalence.
 
 The one-page printable cheat sheet and plain-text reference, matching complete source, GPL-3.0 licence, framework credits, font licence and speech provenance are included. Framework: https://github.com/joakimeriksson/fm1-dock. The font is derived from Terminus under SIL OFL 1.1. No Orchid code or assets are included.
 

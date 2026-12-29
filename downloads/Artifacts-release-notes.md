@@ -1,4 +1,10 @@
-# Artifacts v1.6.0
+# Artifacts v1.6.1
+
+Artifacts starts with **Warm Analog Pad** and **Pop Journey**, the first eight-chord progression in Long Form. Turn PRESETS to change sound or press SEQ to browse progressions. The key stays in C and Big Chords starts off.
+
+The FM-1 diagnostics identify this release as build 35.
+
+## Artifacts v1.6.0
 
 - Open **SEQ** and turn **SELECT** to **Long Form** for six eight-chord progressions. The white keys play all eight steps in order. Press **LFO** to space them across the keyboard.
 - Learn follows all eight steps. **PLAY** advances to the next chord and wraps at the end.
