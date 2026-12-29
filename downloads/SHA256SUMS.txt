@@ -4,6 +4,7 @@ e2ebed1fea09eb0945aee6aefe41326360cc615042d5669b89fbb4bbdb8ed2fe  Artifacts-FM1-
 125edd93a3626ed49569c0c782e8bc79ebb189bd48a7b3612e5039f13468c049  Artifacts-FM1-v1.5.2.zip
 7fae19d25c626a76c933980d0d0239954df63ccac7c65abd8ad1aab6e5610aab  Artifacts-FM1-v1.5.3.zip
 0bbdb940bbdd0946002e1b455b369ae1b6fc86d3b8c26312180e02a875864c22  Artifacts-FM1-v1.5.zip
+ff83a33a5ac7674d7969675fce850662d054f700caf111a831fa0c116a4f8404  Artifacts-FM1-v1.6.0-installer.zip
 521f31e5ead5e6e42a6f025ca4ae43d55010b27e809e09d20dc8cd81fc6d87be  Artifacts-FM1-v1.6.0.zip
 fabe0dde89deb21f1cb06d3b682ac28e8fa05ebeff6cf2fd648d0b25053dbe5e  Artifacts-cheat-sheet.md
 243263243cf5d1faf6d80fc788dea12be56f444a10fec6f37ec1231ece298aaa  Artifacts-cheat-sheet.pdf

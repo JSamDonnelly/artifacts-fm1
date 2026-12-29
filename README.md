@@ -4,7 +4,7 @@ Public beta download and installation page. Firmware v1.6.0, installer revision 
 
 https://soundsbysam.net/artifacts redirects to this GitHub Pages site.
 
-Both index.html (inline installer) and install.html embed the exact v1.6.0 firmware in downloads/Artifacts-FM1-v1.6.0.zip. The main button opens the browser installer on the homepage, which is expanded by default. Setup instructions lead with USB connection and browser installation; a secondary button downloads the optional offline ZIP directly. The ZIP includes the complete host/module, offline installer, matching source, licences, printable cheat sheet and guide.
+Both index.html (inline installer) and install.html embed the exact v1.6.0 firmware in downloads/Artifacts-FM1-v1.6.0.zip. The main button opens the browser installer on the homepage, which is expanded by default. Setup instructions lead with USB connection and browser installation; a secondary button downloads the optional offline ZIP directly. The 798 KB offline ZIP contains the same standalone installer, cheat sheet and licences. The separate full ZIP includes the complete host/module, offline installer, matching source, licences, printable cheat sheet and guide.
 
 v1.6.0 includes the persistent battery ribbon, smoother reverb modulation and the approved high-cut wet return. The audio preview was rendered with that sound engine. Public version 1.6.0 maps to internal framework build 34. The default progression is Joyous 3 with ordinary triads. The Rhodes audio preview was recorded before the output gain increase.
 
